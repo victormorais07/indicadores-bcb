@@ -12,7 +12,7 @@ Fiz pra praticar o básico de engenharia de dados (extrair, tratar, carregar e a
 | Indicador | Último valor | Data |
 |---|---|---|
 | Dólar comercial (venda) | R$ 5,6768 | 31/12/2026 |
-| Meta Selic | 13,75 % a.a. | 01/01/2027 |
+| Meta Selic | 13,75 % a.a. | 02/01/2027 |
 | IPCA mensal | 0,36 % no mês | 11/2026 |
 <!-- fim-indicadores -->
 
